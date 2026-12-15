@@ -1,0 +1,4 @@
+veriseti/
+data.csv
+temiz.csv
+__pycache__/
