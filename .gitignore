@@ -1,0 +1,15 @@
+# Ham veri ve üretilen büyük dosyalar GitHub'a yüklenmez
+# (veri CIC sitesinden indirilir; data.csv ve temiz.csv kod çalışınca üretilir)
+veriseti/
+data.csv
+temiz.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editör
+.vscode/
+.idea/
